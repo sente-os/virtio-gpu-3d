@@ -1,0 +1,4 @@
+{
+	"file_format_version": "1.0.0",
+	"ICD": { "library_path": "/boot/system/lib/libEGL_mesa_virgl.so.0" }
+}

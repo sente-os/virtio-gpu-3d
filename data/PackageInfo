@@ -1,0 +1,18 @@
+name			virtio_gpu_3d
+version			0.1-1
+architecture	arm64
+summary			"3D on the host's GPU, in QEMU"
+description		"Where air/OS runs in QEMU, has its programs draw OpenGL on the GPU of the computer QEMU runs on: a driver for QEMU's virtio-gpu, and Mesa's virgl over it. QEMU has to offer 3D, as virtio-gpu-gl-pci does. Elsewhere it changes nothing."
+packager		"Sente"
+vendor			"Sente"
+copyrights		{ "Mesa, Haiku and air/OS contributors; 2026 Sente" }
+licenses		{ "MIT" }
+urls			{ "https://github.com/sente-os/virtio-gpu-3d" }
+provides {
+	virtio_gpu_3d = 0.1
+}
+requires {
+	haiku
+}
+post-install-scripts { "boot/post-install/virtio_gpu_3d.sh" }
+pre-uninstall-scripts { "boot/pre-uninstall/virtio_gpu_3d.sh" }
