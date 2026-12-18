@@ -23,17 +23,19 @@ Apple silicon, and has not been tried on anything else.
 
 ## Install
 
-There is no package to download yet. In air/OS:
+In air/OS:
 
 ```sh
-git clone https://github.com/sente-os/virtio-gpu-3d
-cd virtio-gpu-3d
-./build.sh
-pkgman install build/virtio_gpu_3d-*.hpkg
+pkgman add-repo https://pkg.getsente.io/airos/arm64
+pkgman install virtio_gpu_3d
 ```
 
 Then restart. GLInfo, in Applications, shows `virgl` once it works.
 `pkgman uninstall virtio_gpu_3d` puts everything back.
+
+To build it instead, in air/OS, `./build.sh` makes `build/virtio_gpu_3d-*.hpkg`.
+It needs gcc, make and m4, which air/OS's repository has, and tar, gzip, xz,
+patch, cmp and pkg-config, which it has not.
 
 ## What works, and what does not
 
